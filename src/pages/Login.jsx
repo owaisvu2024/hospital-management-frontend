@@ -113,7 +113,7 @@ function Login() {
 
                 {slow && (
                     <p className="mt-4 text-center text-sm text-amber-600 dark:text-amber-300">
-                        Server start ho raha hai, 30-60 second lag sakte hain. Page band mat karo.
+                        Waking up the server—please wait 30 to 60 seconds and don't close this page.
                     </p>
                 )}
             </form>
