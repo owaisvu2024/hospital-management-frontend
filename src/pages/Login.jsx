@@ -38,7 +38,7 @@ function Login() {
             if (err.response) {
                 setError('Invalid username or password!');
             } else {
-                setError('Server se jawab nahi aaya. Thori der baad dobara try karo.');
+                setError('The server did not respond. Please try again shortly.');
             }
         } finally {
             clearTimeout(timer);
